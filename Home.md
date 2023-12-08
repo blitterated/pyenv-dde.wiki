@@ -111,6 +111,5 @@ source .bashrc
 
 ### Questions
 
-__Q:__ Use `pyenv global 3.12.0` or `pyenv shell 3.12.0`?
-__A:__ `global`, it's more permanent in the image instead of session only.
+__Q:__ Use `pyenv global 3.12.0` or `pyenv shell 3.12.0`?</br>__A:__ `global`, it's more permanent in the image instead of session only.
 
